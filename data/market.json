@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:47:39+00:00",
+  "generatedAt": "2026-12-09T06:54:36+00:00",
   "sample": false,
   "sources": {
     "treasury": "U.S. Treasury daily par yield curve (home.treasury.gov)",
@@ -7,13 +7,13 @@
   },
   "treasury": {
     "latest": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "y3m": 4.37,
-      "y2": 4.79,
+      "y2": 4.83,
       "y10": 5.01,
-      "y30": 5.37
+      "y30": 5.38
     },
-    "spread2s10s": 0.22,
+    "spread2s10s": 0.18,
     "series": [
       {
         "date": "2026-01-02",
@@ -1645,6 +1645,13 @@
         "y2": 4.79,
         "y10": 5.01,
         "y30": 5.37
+      },
+      {
+        "date": "2026-12-08",
+        "y3m": 4.37,
+        "y2": 4.83,
+        "y10": 5.01,
+        "y30": 5.38
       }
     ]
   },
@@ -1652,133 +1659,133 @@
     {
       "symbol": "SPY",
       "label": "S&P 500 benchmark",
-      "date": "2026-12-07",
-      "close": 721.14,
-      "dayChange": -6.94,
-      "dayChangePct": -0.95
+      "date": "2026-12-08",
+      "close": 724.36,
+      "dayChange": 3.22,
+      "dayChangePct": 0.45
     },
     {
       "symbol": "QQQ",
       "label": "Nasdaq 100 benchmark",
-      "date": "2026-12-07",
-      "close": 644.16,
-      "dayChange": -10.25,
-      "dayChangePct": -1.57
+      "date": "2026-12-08",
+      "close": 649.73,
+      "dayChange": 5.57,
+      "dayChangePct": 0.86
     },
     {
       "symbol": "NVDA",
       "label": "AI compute",
-      "date": "2026-12-07",
-      "close": 130.87,
-      "dayChange": -7.94,
-      "dayChangePct": -5.72
+      "date": "2026-12-08",
+      "close": 129.86,
+      "dayChange": -1.01,
+      "dayChangePct": -0.77
     },
     {
       "symbol": "AMD",
       "label": "Semis",
-      "date": "2026-12-07",
-      "close": 428.69,
-      "dayChange": -22.45,
-      "dayChangePct": -4.98
+      "date": "2026-12-08",
+      "close": 418.96,
+      "dayChange": -9.73,
+      "dayChangePct": -2.27
     },
     {
       "symbol": "MU",
       "label": "Memory",
-      "date": "2026-12-07",
-      "close": 678.12,
-      "dayChange": -48.96,
-      "dayChangePct": -6.73
+      "date": "2026-12-08",
+      "close": 665.15,
+      "dayChange": -12.97,
+      "dayChangePct": -1.91
     },
     {
       "symbol": "SMCI",
       "label": "AI infrastructure",
-      "date": "2026-12-07",
-      "close": 23.08,
-      "dayChange": -1.45,
-      "dayChangePct": -5.91
+      "date": "2026-12-08",
+      "close": 22.34,
+      "dayChange": -0.74,
+      "dayChangePct": -3.21
     },
     {
       "symbol": "INTC",
       "label": "Domestic chips",
-      "date": "2026-12-07",
-      "close": 55.64,
-      "dayChange": -2.87,
-      "dayChangePct": -4.91
+      "date": "2026-12-08",
+      "close": 55.35,
+      "dayChange": -0.29,
+      "dayChangePct": -0.52
     },
     {
       "symbol": "MSFT",
       "label": "Platform + cloud",
-      "date": "2026-12-07",
-      "close": 458.57,
-      "dayChange": 8.57,
-      "dayChangePct": 1.9
+      "date": "2026-12-08",
+      "close": 476.88,
+      "dayChange": 18.31,
+      "dayChangePct": 3.99
     },
     {
       "symbol": "GOOGL",
       "label": "AI + search",
-      "date": "2026-12-07",
-      "close": 287.75,
-      "dayChange": 2.36,
-      "dayChangePct": 0.83
+      "date": "2026-12-08",
+      "close": 284.55,
+      "dayChange": -3.2,
+      "dayChangePct": -1.11
     },
     {
       "symbol": "AMZN",
       "label": "Cloud + commerce",
-      "date": "2026-12-07",
-      "close": 255.26,
-      "dayChange": 0.74,
-      "dayChangePct": 0.29
+      "date": "2026-12-08",
+      "close": 259.43,
+      "dayChange": 4.17,
+      "dayChangePct": 1.63
     },
     {
       "symbol": "AAPL",
       "label": "Platform",
-      "date": "2026-12-07",
-      "close": 349.46,
-      "dayChange": 3.59,
-      "dayChangePct": 1.04
+      "date": "2026-12-08",
+      "close": 354.05,
+      "dayChange": 4.59,
+      "dayChangePct": 1.31
     },
     {
       "symbol": "PLTR",
       "label": "AI software",
-      "date": "2026-12-07",
-      "close": 177.56,
-      "dayChange": -0.36,
-      "dayChangePct": -0.2
+      "date": "2026-12-08",
+      "close": 184.42,
+      "dayChange": 6.86,
+      "dayChangePct": 3.86
     },
     {
       "symbol": "VTI",
       "label": "Total market",
-      "date": "2026-12-07",
-      "close": 356.1,
-      "dayChange": -3.8,
-      "dayChangePct": -1.06
+      "date": "2026-12-08",
+      "close": 357.76,
+      "dayChange": 1.66,
+      "dayChangePct": 0.47
     },
     {
       "symbol": "XLE",
       "label": "Energy",
-      "date": "2026-12-07",
-      "close": 62.49,
-      "dayChange": -0.42,
-      "dayChangePct": -0.67
+      "date": "2026-12-08",
+      "close": 62.66,
+      "dayChange": 0.17,
+      "dayChangePct": 0.27
     },
     {
       "symbol": "DUK",
       "label": "Utilities",
-      "date": "2026-12-07",
-      "close": 132.09,
-      "dayChange": -0.08,
-      "dayChangePct": -0.06
+      "date": "2026-12-08",
+      "close": 130.67,
+      "dayChange": -1.42,
+      "dayChangePct": -1.08
     },
     {
       "symbol": "SLV",
       "label": "Silver",
-      "date": "2026-12-07",
-      "close": 40.89,
-      "dayChange": -0.83,
-      "dayChangePct": -1.99
+      "date": "2026-12-08",
+      "close": 40.72,
+      "dayChange": -0.17,
+      "dayChangePct": -0.42
     }
   ],
   "quotesStale": false,
-  "quotesAsOf": "2026-12-08",
+  "quotesAsOf": "2026-12-09",
   "errors": []
 }
