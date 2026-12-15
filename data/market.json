@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:54:44+00:00",
+  "generatedAt": "2026-12-15T16:06:55+00:00",
   "sample": false,
   "sources": {
     "treasury": "U.S. Treasury daily par yield curve (home.treasury.gov)",
@@ -7,11 +7,11 @@
   },
   "treasury": {
     "latest": {
-      "date": "2026-12-11",
-      "y3m": 4.37,
-      "y2": 4.74,
-      "y10": 4.88,
-      "y30": 5.26
+      "date": "2026-12-14",
+      "y3m": 4.39,
+      "y2": 4.72,
+      "y10": 4.86,
+      "y30": 5.24
     },
     "spread2s10s": 0.14,
     "series": [
@@ -1673,6 +1673,13 @@
         "y2": 4.74,
         "y10": 4.88,
         "y30": 5.26
+      },
+      {
+        "date": "2026-12-14",
+        "y3m": 4.39,
+        "y2": 4.72,
+        "y10": 4.86,
+        "y30": 5.24
       }
     ]
   },
@@ -1680,92 +1687,133 @@
     {
       "symbol": "SPY",
       "label": "S&P 500 benchmark",
-      "date": "2026-12-11",
-      "close": 705.29,
-      "dayChange": 1.79,
-      "dayChangePct": 0.25
+      "date": "2026-12-14",
+      "close": 697.43,
+      "dayChange": -7.86,
+      "dayChangePct": -1.11
     },
     {
       "symbol": "QQQ",
       "label": "Nasdaq 100 benchmark",
-      "date": "2026-12-11",
-      "close": 640.57,
-      "dayChange": 7.97,
-      "dayChangePct": 1.26
+      "date": "2026-12-14",
+      "close": 631.8,
+      "dayChange": -8.77,
+      "dayChangePct": -1.37
     },
     {
       "symbol": "NVDA",
       "label": "AI compute",
-      "date": "2026-12-11",
-      "close": 127.53,
-      "dayChange": 1.96,
-      "dayChangePct": 1.56
+      "date": "2026-12-14",
+      "close": 123.62,
+      "dayChange": -3.91,
+      "dayChangePct": -3.07
     },
     {
       "symbol": "AMD",
       "label": "Semis",
-      "date": "2026-12-11",
-      "close": 420.28,
-      "dayChange": 12.83,
-      "dayChangePct": 3.15
+      "date": "2026-12-14",
+      "close": 408.5,
+      "dayChange": -11.78,
+      "dayChangePct": -2.8
     },
     {
       "symbol": "MU",
       "label": "Memory",
-      "date": "2026-12-11",
-      "close": 756.75,
-      "dayChange": 46.98,
-      "dayChangePct": 6.62
+      "date": "2026-12-14",
+      "close": 739.65,
+      "dayChange": -17.1,
+      "dayChangePct": -2.26
     },
     {
       "symbol": "SMCI",
       "label": "AI infrastructure",
-      "date": "2026-12-11",
-      "close": 21.58,
-      "dayChange": -0.79,
-      "dayChangePct": -3.53
+      "date": "2026-12-14",
+      "close": 21.2,
+      "dayChange": -0.38,
+      "dayChangePct": -1.76
     },
     {
       "symbol": "INTC",
       "label": "Domestic chips",
-      "date": "2026-12-11",
-      "close": 54.65,
-      "dayChange": 1.37,
-      "dayChangePct": 2.57
+      "date": "2026-12-14",
+      "close": 51.86,
+      "dayChange": -2.79,
+      "dayChangePct": -5.11
     },
     {
       "symbol": "MSFT",
       "label": "Platform + cloud",
-      "date": "2026-12-11",
-      "close": 439.91,
-      "dayChange": -1.69,
-      "dayChangePct": -0.38
+      "date": "2026-12-14",
+      "close": 428.19,
+      "dayChange": -11.72,
+      "dayChangePct": -2.66
     },
     {
       "symbol": "GOOGL",
       "label": "AI + search",
-      "date": "2026-12-11",
-      "close": 268.85,
-      "dayChange": -3.13,
-      "dayChangePct": -1.15
+      "date": "2026-12-14",
+      "close": 266.59,
+      "dayChange": -2.26,
+      "dayChangePct": -0.84
+    },
+    {
+      "symbol": "AMZN",
+      "label": "Cloud + commerce",
+      "date": "2026-12-14",
+      "close": 253.28,
+      "dayChange": 0.89,
+      "dayChangePct": 0.35
+    },
+    {
+      "symbol": "AAPL",
+      "label": "Platform",
+      "date": "2026-12-14",
+      "close": 332.67,
+      "dayChange": -5.98,
+      "dayChangePct": -1.77
+    },
+    {
+      "symbol": "PLTR",
+      "label": "AI software",
+      "date": "2026-12-14",
+      "close": 175.89,
+      "dayChange": -3.94,
+      "dayChangePct": -2.19
+    },
+    {
+      "symbol": "VTI",
+      "label": "Total market",
+      "date": "2026-12-14",
+      "close": 344.55,
+      "dayChange": -3.83,
+      "dayChangePct": -1.1
+    },
+    {
+      "symbol": "XLE",
+      "label": "Energy",
+      "date": "2026-12-14",
+      "close": 58.28,
+      "dayChange": -0.54,
+      "dayChangePct": -0.92
+    },
+    {
+      "symbol": "DUK",
+      "label": "Utilities",
+      "date": "2026-12-14",
+      "close": 126.66,
+      "dayChange": -0.19,
+      "dayChangePct": -0.15
+    },
+    {
+      "symbol": "SLV",
+      "label": "Silver",
+      "date": "2026-12-14",
+      "close": 37.75,
+      "dayChange": -1.57,
+      "dayChangePct": -3.99
     }
   ],
   "quotesStale": false,
-  "quotesAsOf": "2026-12-12",
-  "errors": [
-    "AMZN: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "AMZN: could not fetch https://stooq.com/q/d/l/?s=amzn.us&i=d: <urlopen error timed out>",
-    "AAPL: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "AAPL: could not fetch https://stooq.com/q/d/l/?s=aapl.us&i=d: <urlopen error timed out>",
-    "PLTR: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "PLTR: could not fetch https://stooq.com/q/d/l/?s=pltr.us&i=d: <urlopen error timed out>",
-    "VTI: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "VTI: could not fetch https://stooq.com/q/d/l/?s=vti.us&i=d: <urlopen error timed out>",
-    "XLE: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "XLE: could not fetch https://stooq.com/q/d/l/?s=xle.us&i=d: <urlopen error timed out>",
-    "DUK: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "DUK: could not fetch https://stooq.com/q/d/l/?s=duk.us&i=d: <urlopen error timed out>",
-    "SLV: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
-    "SLV: could not fetch https://stooq.com/q/d/l/?s=slv.us&i=d: <urlopen error timed out>"
-  ]
+  "quotesAsOf": "2026-12-15",
+  "errors": []
 }
