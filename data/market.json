@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:52:18+00:00",
+  "generatedAt": "2026-12-31T02:52:34+00:00",
   "sample": false,
   "sources": {
     "treasury": "U.S. Treasury daily par yield curve (home.treasury.gov)",
@@ -7,13 +7,13 @@
   },
   "treasury": {
     "latest": {
-      "date": "2026-12-29",
-      "y3m": 4.47,
-      "y2": 4.85,
-      "y10": 5.07,
-      "y30": 5.46
+      "date": "2026-12-30",
+      "y3m": 4.46,
+      "y2": 4.83,
+      "y10": 5.06,
+      "y30": 5.47
     },
-    "spread2s10s": 0.22,
+    "spread2s10s": 0.23,
     "series": [
       {
         "date": "2026-01-02",
@@ -1750,6 +1750,13 @@
         "y2": 4.85,
         "y10": 5.07,
         "y30": 5.46
+      },
+      {
+        "date": "2026-12-30",
+        "y3m": 4.46,
+        "y2": 4.83,
+        "y10": 5.06,
+        "y30": 5.47
       }
     ]
   },
@@ -1883,7 +1890,40 @@
       "dayChangePct": -1.7
     }
   ],
-  "quotesStale": false,
+  "quotesStale": true,
   "quotesAsOf": "2026-12-30",
-  "errors": []
+  "errors": [
+    "SPY: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "SPY: Stooq CSV is missing the 'Close' column",
+    "QQQ: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "QQQ: Stooq CSV is missing the 'Close' column",
+    "NVDA: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "NVDA: Stooq CSV is missing the 'Close' column",
+    "AMD: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "AMD: Stooq CSV is missing the 'Close' column",
+    "MU: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "MU: Stooq CSV is missing the 'Close' column",
+    "SMCI: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "SMCI: Stooq CSV is missing the 'Close' column",
+    "INTC: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "INTC: Stooq CSV is missing the 'Close' column",
+    "MSFT: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "MSFT: Stooq CSV is missing the 'Close' column",
+    "GOOGL: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "GOOGL: Stooq CSV is missing the 'Close' column",
+    "AMZN: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "AMZN: Stooq CSV is missing the 'Close' column",
+    "AAPL: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "AAPL: Stooq CSV is missing the 'Close' column",
+    "PLTR: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "PLTR: Stooq CSV is missing the 'Close' column",
+    "VTI: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "VTI: Stooq CSV is missing the 'Close' column",
+    "XLE: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "XLE: Stooq CSV is missing the 'Close' column",
+    "DUK: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "DUK: Stooq CSV is missing the 'Close' column",
+    "SLV: Alpha Vantage: We have detected your API key as 9EJRSR7X17WMP3PT and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https:",
+    "SLV: Stooq CSV is missing the 'Close' column"
+  ]
 }
